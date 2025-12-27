@@ -1,0 +1,80 @@
+Source: 记录指出 HMX-1 曾询问此次活动是否违反了该法案。
+Reference: Records indicate that HMX-1 inquired about whether the event might violate the provision.
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: 该指挥官写道“我们问的一个问题是这是否违反了《哈奇法案》，并被告知没有违反。”
+Reference: "One question we asked was if it was a violation of the Hatch Act and were informed it was not," the commander wrote.
+Hypothesis: there is no one of our <unk> , and the <unk> of the <unk> of the <unk> of the <unk> , which is no one of the <unk> .
+--------------------------------------------------------------------------------
+Source: “听起来你被锁住了啊，”副司令回复道。
+Reference: "Sounds like you are locked," the Deputy Commandant replied.
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: 白宫将此次“美国制造”活动定义为官方活动，因此不受《哈奇法案》管辖。
+Reference: The "Made in America" event was designated an official event by the White House, and would not have been covered by the Hatch Act.
+Hypothesis: it will be <unk> to <unk> the united states , and <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: 但是即使是官方活动也带有政治色彩。
+Reference: But even official events have political overtones.
+Hypothesis: but , even the political economy , and economic growth .
+--------------------------------------------------------------------------------
+Source: 活动中，总统推行当时参议院的议题：医疗改革，并大肆吹捧对政府法规的管控。
+Reference: At the event, the President made a push for healthcare reform efforts then underway in the Senate and touted efforts to rein in government regulations.
+Hypothesis: in the united states , the <unk> of the <unk> ratio government securities , and <unk> the government government government officials to <unk> the <unk> of the government .
+--------------------------------------------------------------------------------
+Source: 将海军陆战队一号或空军一号飞机用于政治宣传目的已经不是什么新鲜事。
+Reference: Using the aircraft known as Marine One or Air Force One for politically advantageous purposes is hardly a new phenomenon.
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: 历届总统都被要求出行需乘坐这些飞机。
+Reference: Presidents are required to use them for travel.
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: 但是仅为拍照目的将其征用并不常见。
+Reference: But requisitioning their use solely for a photo-op is unusual.
+Hypothesis: but the <unk> of the <unk> will not be <unk> .
+--------------------------------------------------------------------------------
+Source: 二月份特朗普就受到关注，当时是在佛罗里达州墨尔本，总统专机慢慢滑行，最终停到了他第一次竞选集会的背景布处，而他的推特账户充斥着对前任总统使用总统专机的抱怨信息。
+Reference: Trump drew scrutiny in February when the presidential airplane taxied to the backdrop of his first campaign rally in Melbourne, Fla., and his Twitter account is flush with messages complaining about his predecessor's use of the presidential aircraft.
+Hypothesis: the trump administration , trump administration <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: 白宫副新闻发言人林赛·沃尔特斯称“白宫因此次‘美国制造’展览而激动不已，此次展览展示了来自全部 50 个州的产品，这些产品均由美国工人使用美国材料制造。”
+Reference: "The White House is thrilled with the 'Made In America' showcase that featured products from all 50 states that are made by American workers with American materials," said White House deputy press secretary Lindsay Walters.
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: HMX-1 机组人员经常在华盛顿地区附近和南草坪进行飞行训练，练习将美国总统准确安置在白宫。
+Reference: HMX-1 crews frequently perform training flights around the Washington area and at the South Lawn to practice depositing the President of the United States at the White House with inches of precision.
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> and <unk> <unk> <unk> <unk> <unk> <unk> <unk> , and <unk> the united states .
+--------------------------------------------------------------------------------
+Source: 7 月初特朗普在德国参加 G-20 峰会期间，HMX-1 在白宫练习了 58 次着陆。
+Reference: When Trump was at the G-20 summit in Germany in early July, HMX-1 conducted 58 practice landings at the White House.
+Hypothesis: the <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: 一位官员称，此次美国制造活动飞行计入本月机组人员训练要求中。
+Reference: The flight for the Made in America event counted toward the aircrew's training requirement for the month, an official said.
+Hypothesis: <unk> , the united states , and the united states , and the united states , and the united states .
+--------------------------------------------------------------------------------
+Source: 直升机部队当天也额外飞行了 11 个小时的“非总统支援任务”。
+Reference: Unit helicopters also flew an additional 11 hours that day for "non-presidential support missions."
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .”
+--------------------------------------------------------------------------------
+Source: 白宫方面称纳税人并没有承担此次活动中任何其他道具的费用。
+Reference: The White House said taxpayers did not pick up the burden for any of the other props featured at the event.
+Hypothesis: there is no shortage to be no shortage of the <unk> in any other countries .
+--------------------------------------------------------------------------------
+Source: Sikorsky 发言人称该公司并未参与安排南草坪直升机展示。
+Reference: A spokesperson for Sikorsky said the company was not involved in arranging for the helicopter to be displayed on the South Lawn.
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: HMX-1 并没有保留总统飞行的预算记录，因此要确定此次活动产生的准确费用非常困难。
+Reference: HMX-1 doesn't maintain budgetary records for presidential flights, and determining the precise cost incurred by the event is difficult.
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: 但是根据国防部 2017 财政年度的小时费用记载，VH-3D 的国防部可报销费用为每飞行小时 24,380 美元。
+Reference: But according to Department of Defense hourly rates for fiscal year 2017, the DoD reimbursement rate for the VH-3D is $24,380 per flight hour.
+Hypothesis: but <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> , and <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------
+Source: 部队记录记录了飞机每次从弗吉尼亚州匡提科海军陆战队机场的基地飞行的时间为 30 分钟。
+Reference: Unit records record the aircraft flight time as 30 minutes each way from its home base at Marine Corps Air Facility Quantico in Virginia.
+Hypothesis: <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .
+--------------------------------------------------------------------------------

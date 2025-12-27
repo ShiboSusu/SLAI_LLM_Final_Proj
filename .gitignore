@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+
+# Large installer files (too big for GitHub)
+miniconda.sh
+*.sh.bak
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch models (too large for GitHub)
+*.pt
+*.pth
+*.ckpt
+
+# Tokenizers (can be large)
+*_tokenizers.pt
+
+# Dataset (too large, should be downloaded separately)
+dataset/
+
+# Logs
+*.log
+training_log.txt
+experiment_log.txt
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model outputs
+t5_nmt_model/
+*.bin
+
+# Keep these result files for documentation
+!results_summary.md
+!*_evaluation_results.json
+!*_loss.json
+!*_samples.txt

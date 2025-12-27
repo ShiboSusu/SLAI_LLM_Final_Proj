@@ -1,0 +1,8 @@
+{
+    "beam_1": {
+        "bleu": 8.697898687821118,
+        "chrf": 0.0,
+        "inference_time": 0.0,
+        "samples_per_second": 0.0
+    }
+}
